@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRJa_Aan1UW3O7phsUkcJtVvqbyCJQSGWKgoQ&s" type="image/x-icon">
+    <style></style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>🧾 Expense Tracker</h1>
+      <div class="left">
+        <h2>Transaction History ⇄</h2>
+        <ul>
+
+        </ul>
+      </div>
+      <div class="right">
+        <div class="top">
+          <h2>Your Wallet 🏛️</h2>
+          <h3>Balance</h3>
+          <h3 class="balance">₹ 0.00</h3>
+          <div class="type">
+            <h3>Income <span class="income">₹ 0.00</span></h3>
+            <h3>Expense <span class="expense">₹ 0.00</span></h3>
+          </div>
+        </div>
+        <div class="bottom">
+          <h2> Add Transaction </h2>
+
+          <div class="form-row">
+            <label for="description">Description :</label>
+            <input
+              type="text"
+              id="description"
+              placeholder="Enter description"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="amount">Amount :</label>
+            <input type="number" id="amount" placeholder="Enter amount" />
+          </div>
+
+          <div class="radio-grp">
+            <input type="radio" id="income" name="transaction-type" />
+            <label for="income">Income</label>
+            <input type="radio" id="expense" name="transaction-type" />
+            <label for="expense">Expense</label>
+          </div>
+
+          <button id="add-transaction">Add Transaction</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
